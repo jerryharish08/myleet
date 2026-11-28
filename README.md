@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/jerryharish08/myleet/tree/master/0139-word-break) |
 | [0149-max-points-on-a-line](https://github.com/jerryharish08/myleet/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/jerryharish08/myleet/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/jerryharish08/myleet/tree/master/0152-maximum-product-subarray) |
 | [0164-maximum-gap](https://github.com/jerryharish08/myleet/tree/master/0164-maximum-gap) |
 | [0174-dungeon-game](https://github.com/jerryharish08/myleet/tree/master/0174-dungeon-game) |
 | [0179-largest-number](https://github.com/jerryharish08/myleet/tree/master/0179-largest-number) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/jerryharish08/myleet/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/jerryharish08/myleet/tree/master/0119-pascals-triangle-ii) |
 | [0139-word-break](https://github.com/jerryharish08/myleet/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/jerryharish08/myleet/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/jerryharish08/myleet/tree/master/0174-dungeon-game) |
 ## Divide and Conquer
 |  |
